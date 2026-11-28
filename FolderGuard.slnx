@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="FolderGuardApp/FolderGuardApp.vcxproj" Id="ef5b4103-3c67-4dce-84ca-527dd8690ea4">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="FolderGuardDriver/FolderGuardDriver.vcxproj">
+    <Deploy />
+  </Project>
+</Solution>

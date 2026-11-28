@@ -1,0 +1,29 @@
+# Visual Studio / Build artifacts
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.db
+*.opendb
+*.ipch
+*.tlog
+*.log
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.sys
+*.cat
+*.cer
+*.inf_loc
+
+# Local runtime config & third-party clone
+*.cfg
+ThirdParty/
